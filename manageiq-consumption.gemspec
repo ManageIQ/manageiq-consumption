@@ -19,7 +19,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "money-rails", "~> 1.9"
-  spec.add_dependency "hashdiff", "~> 1.0"
+  spec.add_dependency "hashdiff", "~> 2.0"
 
   spec.add_development_dependency "manageiq-style"
   spec.add_development_dependency "simplecov", ">= 0.21.2"
